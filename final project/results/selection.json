@@ -1,0 +1,191 @@
+{
+  "variant": "LambdaRank_neural_leaves15",
+  "kind": "lightgbm",
+  "columns": [
+    "query_len",
+    "query_unique",
+    "title_len",
+    "body_len",
+    "title_window",
+    "body_window",
+    "title_phrase",
+    "body_phrase",
+    "title_coverage",
+    "title_idf_coverage",
+    "title_tfidf",
+    "title_max_tf",
+    "title_bm25_k0.6_b0.3",
+    "title_bm25_k0.6_b0.75",
+    "title_bm25_k1.2_b0.3",
+    "title_bm25_k1.2_b0.75",
+    "title_bm25_k2.0_b0.3",
+    "title_bm25_k2.0_b0.75",
+    "body_coverage",
+    "body_idf_coverage",
+    "body_tfidf",
+    "body_max_tf",
+    "body_bm25_k0.6_b0.3",
+    "body_bm25_k0.6_b0.75",
+    "body_bm25_k1.2_b0.3",
+    "body_bm25_k1.2_b0.75",
+    "body_bm25_k2.0_b0.3",
+    "body_bm25_k2.0_b0.75",
+    "bm25f_w0.5_k0.6",
+    "bm25f_w0.5_k1.2",
+    "bm25f_w0.5_k2.0",
+    "bm25f_w1.0_k0.6",
+    "bm25f_w1.0_k1.2",
+    "bm25f_w1.0_k2.0",
+    "bm25f_w2.0_k0.6",
+    "bm25f_w2.0_k1.2",
+    "bm25f_w2.0_k2.0",
+    "bm25f_w4.0_k0.6",
+    "bm25f_w4.0_k1.2",
+    "bm25f_w4.0_k2.0",
+    "coverage",
+    "field_mix",
+    "passage_bm25",
+    "passage_coverage",
+    "passage_position",
+    "title_bigram_coverage",
+    "body_bigram_coverage",
+    "title_char_jaccard",
+    "raw_title_phrase",
+    "url_coverage",
+    "url_depth",
+    "url_len",
+    "field_mix_norm",
+    "bm25f_w1.0_k1.2_norm",
+    "passage_bm25_norm",
+    "hw2_score",
+    "neural_head",
+    "neural_passage",
+    "neural_max",
+    "neural_gap"
+  ],
+  "params": {
+    "objective": "lambdarank",
+    "metric": "None",
+    "label_gain": [
+      0,
+      1,
+      3,
+      7
+    ],
+    "lambdarank_truncation_level": 13,
+    "learning_rate": 0.03,
+    "num_leaves": 15,
+    "min_data_in_leaf": 50,
+    "lambda_l2": 5.0,
+    "feature_fraction": 0.9,
+    "seed": 42,
+    "num_threads": 4,
+    "deterministic": true,
+    "force_col_wise": true,
+    "verbosity": -1
+  },
+  "iterations": 393,
+  "model": "LambdaRank_neural_leaves15.txt",
+  "seed": 42,
+  "cache_manifest": {
+    "version": 1,
+    "sources": [
+      {
+        "path": "/home/nastya/ir_final_project/data/vkmarco-docs.tsv",
+        "bytes": 16758392268,
+        "mtime_ns": 1796372832686918600,
+        "sha256": null
+      },
+      {
+        "path": "/home/nastya/ir_final_project/data/vkmarco-doceval-queries.tsv",
+        "bytes": 150731,
+        "mtime_ns": 1796372740287385400,
+        "sha256": "f58bfd769ffc3ccb203737bd1fe63de0b732e5ec2f7e9bb3f3717fbbe6c09a1e"
+      },
+      {
+        "path": "/home/nastya/ir_final_project/data/vkmarco-doctrain-queries.tsv",
+        "bytes": 1100076,
+        "mtime_ns": 1796372832741693600,
+        "sha256": "0d1f6cf068a2637185bdaac34e754645af357170e5343484b59c213dbb6532fc"
+      },
+      {
+        "path": "/home/nastya/ir_final_project/data/vkmarco-doctrain-qrels.tsv",
+        "bytes": 9596216,
+        "mtime_ns": 1796372832729510200,
+        "sha256": "fa842d046036f37cb699afb08c75d223e09315aa780be1918e42595f67ff2032"
+      },
+      {
+        "path": "/home/nastya/ir_final_project/data/objects.csv",
+        "bytes": 1504791,
+        "mtime_ns": 1796372740262375200,
+        "sha256": "9d60d274ff45ef17fcb6dfe9324ace9223ddb8e64f333ffa5f3ee3605856cefe"
+      }
+    ],
+    "code": {
+      "solution.py": "0dbdb3b8682457a6b3d9bb1b3925c95458948558ddbde7e34205103bcca5c9c1",
+      "text_utils.py": "baf0043ca8a5e4738f2a5bc1dd7626298ed08d03e4aaab2493a88a7a8671d9ed",
+      "neural.py": "0a4c38917fcd3ce3684dac54f9b2283f78531588ad01b98313cc1586b3bc103d"
+    }
+  },
+  "neural_meta": {
+    "model": "BAAI/bge-reranker-v2-m3",
+    "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+    "max_length": 512,
+    "precision": "fp16",
+    "views": [
+      "title+head",
+      "title+best_120_words"
+    ],
+    "version": 1,
+    "cache_manifest": {
+      "version": 1,
+      "sources": [
+        {
+          "path": "/home/nastya/ir_final_project/data/vkmarco-docs.tsv",
+          "bytes": 16758392268,
+          "mtime_ns": 1796372832686918600,
+          "sha256": null
+        },
+        {
+          "path": "/home/nastya/ir_final_project/data/vkmarco-doceval-queries.tsv",
+          "bytes": 150731,
+          "mtime_ns": 1796372740287385400,
+          "sha256": "f58bfd769ffc3ccb203737bd1fe63de0b732e5ec2f7e9bb3f3717fbbe6c09a1e"
+        },
+        {
+          "path": "/home/nastya/ir_final_project/data/vkmarco-doctrain-queries.tsv",
+          "bytes": 1100076,
+          "mtime_ns": 1796372832741693600,
+          "sha256": "0d1f6cf068a2637185bdaac34e754645af357170e5343484b59c213dbb6532fc"
+        },
+        {
+          "path": "/home/nastya/ir_final_project/data/vkmarco-doctrain-qrels.tsv",
+          "bytes": 9596216,
+          "mtime_ns": 1796372832729510200,
+          "sha256": "fa842d046036f37cb699afb08c75d223e09315aa780be1918e42595f67ff2032"
+        },
+        {
+          "path": "/home/nastya/ir_final_project/data/objects.csv",
+          "bytes": 1504791,
+          "mtime_ns": 1796372740262375200,
+          "sha256": "9d60d274ff45ef17fcb6dfe9324ace9223ddb8e64f333ffa5f3ee3605856cefe"
+        }
+      ],
+      "code": {
+        "solution.py": "0dbdb3b8682457a6b3d9bb1b3925c95458948558ddbde7e34205103bcca5c9c1",
+        "text_utils.py": "baf0043ca8a5e4738f2a5bc1dd7626298ed08d03e4aaab2493a88a7a8671d9ed",
+        "neural.py": "0a4c38917fcd3ce3684dac54f9b2283f78531588ad01b98313cc1586b3bc103d"
+      }
+    }
+  },
+  "split_queries": {
+    "train": 10179,
+    "dev": 2182,
+    "audit": 2182
+  },
+  "zero_ideal_queries": {
+    "dev": 0,
+    "audit": 0
+  },
+  "elapsed_seconds": 132.92304855700058
+}

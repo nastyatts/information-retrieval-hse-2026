@@ -1,0 +1,65 @@
+{
+  "bootstrap_samples": 10000,
+  "bootstrap_seed": 42,
+  "comparisons": [
+    {
+      "reference": "BM25F_tuned",
+      "candidate": "LambdaRank_neural_leaves15",
+      "mean_delta": 0.07467675307891226,
+      "ci_low": 0.0681428611983612,
+      "ci_high": 0.08132403243723416,
+      "wins": 1439,
+      "losses": 674,
+      "ties": 69,
+      "median_delta": 0.06009490114268995
+    },
+    {
+      "reference": "LambdaRank_passage_leaves31",
+      "candidate": "LambdaRank_neural_leaves15",
+      "mean_delta": 0.06236850600963551,
+      "ci_low": 0.05594540165073385,
+      "ci_high": 0.06883997715015745,
+      "wins": 1373,
+      "losses": 731,
+      "ties": 78,
+      "median_delta": 0.04479986717669643
+    },
+    {
+      "reference": "neural_head",
+      "candidate": "LambdaRank_neural_leaves15",
+      "mean_delta": 0.005540137872064981,
+      "ci_low": 0.0026406685468745947,
+      "ci_high": 0.008483194058916453,
+      "wins": 1032,
+      "losses": 947,
+      "ties": 203,
+      "median_delta": 0.0
+    },
+    {
+      "reference": "LambdaRank_lexical_leaves15",
+      "candidate": "LambdaRank_passage_leaves31",
+      "mean_delta": 0.000833021548162574,
+      "ci_low": -0.0021757110631008257,
+      "ci_high": 0.003848903119332699,
+      "wins": 973,
+      "losses": 1011,
+      "ties": 198,
+      "median_delta": 0.0
+    },
+    {
+      "reference": "neural_head",
+      "candidate": "neural_passage",
+      "mean_delta": -0.012536859066795164,
+      "ci_low": -0.016502957700044018,
+      "ci_high": -0.008667167166036665,
+      "wins": 842,
+      "losses": 1185,
+      "ties": 155,
+      "median_delta": -0.006660322048317346
+    }
+  ],
+  "gain_neural_share": 0.7818173479225536,
+  "zero_scores": 7,
+  "perfect_scores": 57,
+  "below_half": 328
+}

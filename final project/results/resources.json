@@ -1,0 +1,18 @@
+{
+  "n_docs": 1258656,
+  "train_pairs": 460030,
+  "test_pairs": 63546,
+  "prepare_seconds": 2090.233510635,
+  "neural_seconds_excluding_load": 15771.53441773,
+  "selection_and_refit_seconds": 132.92304855700058,
+  "neural_pairs_per_second": 33.19753082562517,
+  "peak_pytorch_cuda_gib": 1.2463717460632324,
+  "hardware_reported": {
+    "gpu": "NVIDIA GeForce RTX 4060 8 GB",
+    "system_ram_gb": 16,
+    "os": "Windows + Ubuntu WSL"
+  },
+  "cpu_model": null,
+  "peak_ram_gib": null,
+  "python_version_logged": null
+}
